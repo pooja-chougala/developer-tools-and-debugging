@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developer Tools Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1 id="page-title">Developer Tools Practice Page</h1>
+    <p id="status" role="status" aria-live="polite">Ready.</p>
+
+    <section aria-labelledby="dom-heading">
+      <h2 id="dom-heading">DOM and events</h2>
+      <button id="change-title" type="button">Change heading</button>
+      <button id="add-item" type="button">Add list item</button>
+      <button id="log-message" type="button">Write console message</button>
+      <button id="create-error" type="button">Create console error</button>
+      <button id="trigger-debug" type="button">Trigger debug function</button>
+      <ul id="items">
+        <li>Initial item</li>
+      </ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
